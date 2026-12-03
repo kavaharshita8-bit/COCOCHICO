@@ -1,0 +1,6 @@
+{
+  "name": "COCOCHICO CAFÉ",
+  "description": "COCOCHICO CAFÉ in Bhavnagar, Gujarat — Specialty coffee, wood-fired pizza, waffles, thick shakes, and artisan breads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
